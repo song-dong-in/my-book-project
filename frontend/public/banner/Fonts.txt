@@ -1,0 +1,13 @@
+Fonts used in this design:
+
+Font: Boogaloo
+Author: John Vargas Beltrán
+Url: https://fonts.google.com/specimen/Boogaloo
+
+Font: Montserrat
+Author: Julieta Ulanovsky,Sol Matas,Juan Pablo del Peral,Jacques Le Bailly
+Url: https://fonts.google.com/specimen/Montserrat
+
+Font: Open Sans
+Author: Steve Matteson
+Url: https://fonts.google.com/specimen/Open+Sans
